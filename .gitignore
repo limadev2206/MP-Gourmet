@@ -1,0 +1,6 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Imagem de referência local (não precisa ir para o servidor)
+table.png
